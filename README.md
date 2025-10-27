@@ -1,6 +1,8 @@
 # Applitools Eyes addon for Storybook
 
-Run and triage visual tests **inside Storybook**. Ideal for local development, design reviews, and quick feedback without leaving the component explorer.
+Run and triage visual tests **inside the Storybook UI**. Ideal for local development, design reviews, and quick feedback without leaving the component explorer.
+
+If you're looking for our CLI version, please see our [Quick Start Guide](https://applitools.com/docs/eyes/sdks/storybook).
 
 ## Requirements
 
@@ -86,4 +88,4 @@ For additional options and supported browsers/devices, see [Configuration](https
 
 _Why this matters_: what you see here is exactly what the addon will use during execution, removing guesswork.
 
-**Learn more about the Applitools Eyes UI Addon & the Storybook CLI SDK in our [SDK documentation](https://applitools.com/docs/eyes/sdks/storybook/addon).**
+**Learn more about this Applitools Eyes UI Addon & the Storybook CLI SDK in our [SDK documentation](https://applitools.com/docs/eyes/sdks/storybook/addon).**
