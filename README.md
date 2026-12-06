@@ -38,12 +38,12 @@ There are two ways to start a run:
 - **From the left sidebar test module** → click **Run** (bottom-left).
 - **From the Applitools tab inside a story** → click **Run**.
 
-Either way, the addon runs Eyes for the **current story** (or as appropriate for your setup) and streams results back into the Applitools tab.
+Either way, the addon runs Eyes on **all stories** in your Storybook and streams results back into the Applitools tab.
 Results include each configured **browser/device** from your `applitools.config.js`.
 
 1. Start Storybook.
 2. Open the **Applitools** tab for any component.
-3. Click **Run** to execute visual tests for its stories. Results appear inline, including each configured browser/device.
+3. Click **Run** to execute visual tests for all stories. Results for the open story appear inline, including each configured browser/device.
 
 
 ## Reviewing results (status & filtering)
